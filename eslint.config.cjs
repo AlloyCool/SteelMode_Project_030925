@@ -1,8 +1,8 @@
-import eslint from 'eslint';
-import reactPlugin from 'eslint-plugin-react';
-import typescriptPlugin from '@typescript-eslint/eslint-plugin';
-import prettierPlugin from 'eslint-plugin-prettier';
-import parser from '@typescript-eslint/parser';
+const eslint = require('eslint');
+const reactPlugin = require('eslint-plugin-react');
+const typescriptPlugin = require('@typescript-eslint/eslint-plugin');
+const prettierPlugin = require('eslint-plugin-prettier');
+const parser = require('@typescript-eslint/parser');
 
 const { Linter } = eslint;
 
@@ -34,4 +34,5 @@ const config = /** @type {Linter.FlatConfig} */ ([
   },
 ]);
 
-export default config;
+module.exports = config;
+
