@@ -26,9 +26,15 @@
     "forceConsistentCasingInFileNames": true,
     "incremental": true,
     "tsBuildInfoFile": "./build/.tsbuildinfo",
-    "jsx": "react-jsx", 
-},
+    "jsx": "react-jsx",
+    "outDir": "./dist"
+  },
   "include": ["src/**/*"],
   "exclude": ["node_modules", "dist"]
 }
+
+
+
+
+
 
