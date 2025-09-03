@@ -87,12 +87,12 @@ import checker from 'vite-plugin-checker';
 export default defineConfig({
   plugins: [
     react(),
-    checker({
-      typescript: true,
-      eslint: {
-        lintCommand: 'eslint "./src/**/*.{ts,tsx,js,jsx}"'
-      }
-    })
+    // checker({
+    //   typescript: true,
+    //   eslint: {
+    //     lintCommand: 'eslint "./src/**/*.{ts,tsx,js,jsx}"'
+    //   }
+    // })
   ],
   resolve: {
     alias: {

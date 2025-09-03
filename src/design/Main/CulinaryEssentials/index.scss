@@ -1,0 +1,166 @@
+
+
+.culinaryEssentials_empty{
+    padding: 135px;
+    // border: 1px solid red;
+
+    .culinaryEssentials_content{
+        // border: 1px solid red;
+        .culinaryEssentials_container{
+            // border: 1px solid red;
+            display: flex;
+            flex-direction: column;
+            gap: 55px;
+            h1{
+                width: 525px;
+            }
+    
+            .culinaryEssentials_row_1{
+                margin-top: 15px;
+                // border: 1px solid green;
+                height: 301px;
+                display: flex;
+                // justify-content: space-between;
+                gap: 54px;
+                
+                .culinaryEssentials_row_1-img_1{
+                    width: 646px;
+                    height: 301px;
+                    // border: 1px solid green;
+                    border-radius: 16px;
+    
+                }
+    
+                .culinaryEssentials_row_1-img_2{
+                    width: 370px;
+                    height: 301px;
+                    // border: 1px solid red;
+                    border-radius: 16px;
+                }
+    
+                .culinaryEssentials_row_box{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 35px;
+                    // border: 1px solid green;
+                    
+                    width: 495px;
+                    img{
+                        width: 84px;
+                        height: 84px;
+                    }
+    
+                    .culinaryEssentials_row_1_inner_box{
+                        // border: 1px solid green;
+    
+                        height: 301px;
+                        display: flex;
+                        gap: 22px;
+                        flex-direction: column;
+                        
+                    }
+                }
+                
+            }
+    
+            .culinaryEssentials_row_2{
+                display: flex;
+                // justify-content: space-between;
+                gap: 54px;
+                // gap: 55px;
+                // border: 1px solid red;
+                height: 301px;
+    
+                .culinaryEssentials_row_2-img_1{
+                    height: 301px;
+                    width: 357px;
+                    border-radius: 16px;
+                }
+    
+                .culinaryEssentials_row_2_box_1{
+                    // border: 1px solid green;
+                    display: flex;
+                    flex-direction:column;
+                    gap: 22px;
+                    
+                    p{
+                        width: 570px;
+                    }
+                }
+                .culinaryEssentials_row_2_box_2{
+                    display: flex;
+                    flex-direction:column;
+                    gap: 22px;
+                    
+                    p{
+                        width: 320px;
+                    }
+                }
+            }
+    
+            .culinaryEssentials_row_3{
+                display: flex;
+                // justify-content: space-between;
+                gap: 54px;
+                .culinaryEssentials_row_3-img_1{
+                    width: 357px;
+                    height: 301px;
+                    border-radius: 16px;
+                }
+                .culinaryEssentials_row_3-img_2{
+                    width: 714px;
+                    height: 301px;
+                    border-radius: 16px;
+                }
+                p{
+                    width: 320px;
+                    // border: 1px solid red;
+                }
+                h4{
+                    width: 378px;
+                }
+                
+            }
+    
+            .culinaryEssentials_row_4{
+                display: flex;
+                // justify-content: space-between;
+                gap: 54px;
+                .culinaryEssentials_row_4-img_1{
+                    width: 357px;
+                    height: 301px;
+                    border-radius: 16px;
+                }
+                p{
+                    width: 350px;
+                    // border: 1px solid red;
+                }
+            }
+            .culinaryEssentials_row_4_box_2{
+                padding-left: 100px;
+            }
+        }
+    }
+}
+
+
+
+
+
+
+#culinaryEssentials_icons{
+    width: 84px;
+    height: 84px;
+}
+
+#culinary_text_p{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+#culinary_h4{
+    font-size: 26px;
+    font-weight: 500;
+    margin-top: 20px;
+}
+

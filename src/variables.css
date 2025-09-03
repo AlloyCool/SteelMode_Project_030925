@@ -1,181 +1,136 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;600;700;800;900&display=swap');
+/* @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;600;700;800;900&display=swap'); */
 
 :root {
   /* ============== Default rules ============== */
-  padding: 0;
-  margin: 0;
+  /* padding: 0;
+  margin: 0; */
   box-sizing: border-box;
   text-decoration: none;
 
   /* ============== Размеры контейнеров ============== */
-  --container-width-lg: 1920px;
-  --container-width-md: 1280px;
+  --container-width-lg: 1600px;
+  /* --container-width-md: 1280px;
   --container-width-sm: 768px;
   --container-width-xs: 480px;
-  --container-width-xxs: 360px;
+  --container-width-xxs: 360px; */
 
   /* ============== Шрифты ============== */
-  --font-family-base: 'Helvetica, Arial, sans-serif';
+  /* --font-family-base: 'Helvetica, Arial, sans-serif';
   --font-family-roboto: 'Roboto', sans-serif;
-  --font-family-inter: 'Inter', sans-serif;
+  --font-family-inter: 'Inter', sans-serif; */
   --font-family-poppins: 'Poppins', sans-serif;
 
   /* ============== Цвета ============== */
   /* Цвета для шрифта */
-  --text-color-primary: #333;
-  --text-color-secondary: #6c757d;
+  --text-color-primary: #313131;
+  --text-color-secondary: #fffdfc;
+  --text-color-third: #4d8d5f;
 
   /* Цвета для заднего фона */
-  --background-color-primary: #fff;
-  --background-color-secondary: #f8f9fa;
+  --background-color-primary: #ffffff;
+  --background-color-secondary: #f5f5f5;
 
   /* Цвета для заголовков */
-  --header-color-h1: #343a40;
-  --header-color-h2: #495057;
-  --header-color-h3: #6c757d;
-  --header-color-h4: #adb5bd;
+  /* --header-color-h1: #343a40; */
+  /* --header-color-h2: #495057; */
+  /* --header-color-h3: #6c757d; */
+  /* --header-color-h4: #adb5bd; */
 
   /* Цвета границ */
-  --border-color-primary: #ccc;
-  --border-color-secondary: #dee2e6;
+  /* --border-color-primary: #ccc; */
+  /* --border-color-secondary: #dee2e6; */
 
   /* Цвета для акцентов */
-  --primary-color: #007bff;
-  --secondary-color: #6c757d;
+  /* --primary-color: #007bff; */
+  /* --secondary-color: #6c757d; */
 
   /* ============== Основные размеры шрифтов ============== */
-  --font-size-base-lg: 16px; /* Large screens */
-  --font-size-base-md: 14px; /* Medium screens */
-  --font-size-base-sm: 12px; /* Small screens */
-  --font-size-base-xs: 10px; /* Extra small screens */
+  /* --font-size-base-lg: 16px; Large screens */
+  /* --font-size-base-md: 14px; Medium screens */
+  /* --font-size-base-sm: 12px; Small screens */
+  /* --font-size-base-xs: 10px; Extra small screens */
 
-  --font-size-lg-lg: 18px; /* Large screens */
-  --font-size-lg-md: 16px; /* Medium screens */
-  --font-size-lg-sm: 14px; /* Small screens */
-  --font-size-lg-xs: 12px; /* Extra small screens */
+  /* --font-size-lg-lg: 18px; Large screens */
+  /* --font-size-lg-md: 16px; Medium screens */
+  /* --font-size-lg-sm: 14px; Small screens */
+  /* --font-size-lg-xs: 12px; Extra small screens */
 
-  --font-size-sm-lg: 14px; /* Large screens */
-  --font-size-sm-md: 12px; /* Medium screens */
-  --font-size-sm-sm: 10px; /* Small screens */
-  --font-size-sm-xs: 8px; /* Extra small screens */
+  /* --font-size-sm-lg: 14px; Large screens */
+  /* --font-size-sm-md: 12px; Medium screens */
+  /* --font-size-sm-sm: 10px; Small screens */
+  /* --font-size-sm-xs: 8px; Extra small screens */
 
-  --font-size-xs-lg: 12px; /* Large screens */
-  --font-size-xs-md: 10px; /* Medium screens */
-  --font-size-xs-sm: 8px; /* Small screens */
-  --font-size-xs-xs: 6px; /* Extra small screens */
+  /* --font-size-xs-lg: 12px; Large screens */
+  /* --font-size-xs-md: 10px; Medium screens */
+  /* --font-size-xs-sm: 8px; Small screens */
+  /* --font-size-xs-xs: 6px; Extra small screens */
 
-  --font-size-xxs-lg: 10px; /* Large screens */
-  --font-size-xxs-md: 8px; /* Medium screens */
-  --font-size-xxs-sm: 6px; /* Small screens */
-  --font-size-xxs-xs: 4px; /* Extra small screens */
+  /* --font-size-xxs-lg: 10px; Large screens */
+  /* --font-size-xxs-md: 8px; Medium screens */
+  /* --font-size-xxs-sm: 6px; Small screens */
+  /* --font-size-xxs-xs: 4px; Extra small screens */
 
   /* ============== Заголовки ============== */
-  --font-size-h1-lg: 64px; /* Large screens */
-  --font-size-h2-lg: 48px;
-  --font-size-h3-lg: 36px;
-  --font-size-h4-lg: 24px;
+  /* --font-size-h1-lg: 64px; Large screens */
+  /* --font-size-h2-lg: 48px; */
+  /* --font-size-h3-lg: 36px; */
+  /* --font-size-h4-lg: 24px; */
 
-  --font-size-h1-md: 48px; /* Medium screens */
-  --font-size-h2-md: 36px;
-  --font-size-h3-md: 28px;
-  --font-size-h4-md: 20px;
+  /* --font-size-h1-md: 48px; Medium screens */
+  /* --font-size-h2-md: 36px; */
+  /* --font-size-h3-md: 28px; */
+  /* --font-size-h4-md: 20px; */
 
-  --font-size-h1-sm: 36px; /* Small screens */
-  --font-size-h2-sm: 28px;
-  --font-size-h3-sm: 24px;
-  --font-size-h4-sm: 18px;
+  /* --font-size-h1-sm: 36px; Small screens */
+  /* --font-size-h2-sm: 28px; */
+  /* --font-size-h3-sm: 24px; */
+  /* --font-size-h4-sm: 18px; */
 
-  --font-size-h1-xs: 28px; /* Extra small screens */
-  --font-size-h2-xs: 24px;
-  --font-size-h3-xs: 20px;
-  --font-size-h4-xs: 16px;
+  /* --font-size-h1-xs: 28px; Extra small screens */
+  /* --font-size-h2-xs: 24px; */
+  /* --font-size-h3-xs: 20px; */
+  /* --font-size-h4-xs: 16px; */
 
   /* ============== Подзаголовки и мелкий текст ============== */
   /* --font-size-subtitle: 20px;
     --font-size-small: 12px; */
 
   /* ============== Отступы ============== */
-  --padding-base: 10px;
-  --padding-lg: 20px;
-  --padding-md: 15px;
-  --padding-sm: 10px;
-  --padding-xs: 5px;
-  --padding-xss: 2px;
+  /* --padding-base: 10px; */
+  /* --padding-lg: 20px; */
+  /* --padding-md: 15px; */
+  /* --padding-sm: 10px; */
+  /* --padding-xs: 5px; */
+  /* --padding-xss: 2px; */
 
-  --margin-base: 10px;
-  --margin-lg: 20px;
-  --margin-md: 15px;
-  --margin-sm: 10px;
-  --margin-xs: 5px;
-  --margin-xss: 2px;
+  /* --margin-base: 10px; */
+  /* --margin-lg: 20px; */
+  /* --margin-md: 15px; */
+  /* --margin-sm: 10px; */
+  /* --margin-xs: 5px; */
+  /* --margin-xss: 2px; */
 
   /* ============== Радиусы ============== */
-  --border-radius-full: 100%;
-  --border-radius-lg: 64px;
-  --border-radius-md: 32px;
-  --border-radius-sm: 16px;
-  --border-radius-xs: 8px;
-  --border-radius-xxs: 4px;
-  --border-radius-tiny: 2px;
+  /* --border-radius-full: 100%; */
+  /* --border-radius-lg: 64px; */
+  /* --border-radius-md: 32px; */
+  /* --border-radius-sm: 16px; */
+  /* --border-radius-xs: 8px; */
+  /* --border-radius-xxs: 4px; */
+  /* --border-radius-tiny: 2px; */
 
   /* ============== ELSE RULES ============== */
 
-  /* Удаление подчеркивания у ссылок */
-  a {
-    text-decoration: none;
-    color: inherit;
-  }
-
-  /* Удаление маркеров списка */
-  ul,
-  ol {
-    list-style: none;
-  }
-
-  /* Установка максимальной ширины изображений */
-  img {
-    max-width: 100%;
-    height: auto;
-    display: block;
-  }
-
-  /* Удаление отступов у таблиц */
-  table {
-    border-collapse: collapse;
-    border-spacing: 0;
-  }
-
-  /* Удаление встроенных стилей кнопок */
-  button {
-    border: none;
-    background: none;
-    padding: 0;
-    cursor: pointer;
-  }
-
-  /* Удаление возможности изменения размеров textarea */
-  textarea {
-    resize: none;
-  }
-
-  /* Удаление отступов у полей форм */
-  input,
-  textarea,
-  select,
-  button {
-    margin: 0;
-  }
-
   /* Удаление outline при фокусе, можно изменить на custom outline */
-  *:focus {
+  /* *:focus {
     outline: none;
-  }
+  } */
 
   /* Общие настройки шрифта для всех элементов */
-  * {
+  /* * {
     font-family: var(--font-family-base);
     font-size: var(--font-size-base-lg);
-  }
+  } */
 }

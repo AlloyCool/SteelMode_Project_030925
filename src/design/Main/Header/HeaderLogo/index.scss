@@ -1,0 +1,25 @@
+.headerlogo_content{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    img{
+        width: 23px;
+        height: 31px;
+        transition: all .2s ease;
+
+    }
+    img:hover{
+        transform: scale(1.1);
+        cursor: pointer;
+        transition: all .2s ease;
+    }
+    a{
+        font-size: 28px;
+        font-weight: 600;
+    }
+   
+}
+
+.headerlogo_content:hover{
+    
+}

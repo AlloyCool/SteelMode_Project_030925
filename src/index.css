@@ -1,19 +1,25 @@
 @import 'variables.css';
 
 /* Глобальные стили */
+html {
+  scroll-behavior: smooth;
+}
 body {
-  font-family: var(--font-family-base);
+  font-family: var(--font-family-poppins);
   background-color: var(--background-color);
   color: var(--text-color);
-  padding: var(--padding-base);
-  margin: var(--margin-base);
+  padding: 0;
+  margin: 0;
+  /* padding: var(--padding-base); */
+  /* margin: var(--margin-base); */
 }
 
 /* Стили для контейнеров */
 .container-lg {
   max-width: var(--container-width-lg);
+  margin: 0 auto;
 }
-.container-md {
+/* .container-md {
   max-width: var(--container-width-md);
 }
 .container-sm {
@@ -24,7 +30,7 @@ body {
 }
 .container-xxs {
   max-width: var(--container-width-xxs);
-}
+} */
 
 /* Стили для заголовков */
 h1 {
@@ -48,8 +54,22 @@ h4 {
   font-size: var(--font-size-small);
 }
 
+#a_base {
+  color: rgb(240, 240, 240);
+  transition: all 0.2s ease;
+  /* border: 1px solid red; */
+  padding: 0.5rem;
+  border-bottom: 1px solid transparent;
+}
+
+#a_base:hover {
+  color: white;
+  transition: all 0.2s ease;
+  border-bottom: 1px solid white;
+}
+
 /* Применение радиусов */
-.full-radius {
+/* .full-radius {
   border-radius: var(--border-radius-full);
 }
 .large-radius {
@@ -66,7 +86,7 @@ h4 {
 }
 .tiny-radius {
   border-radius: var(--border-radius-tiny);
-}
+} */
 
 /* ELSE RULES */
 
@@ -88,41 +108,59 @@ img {
   height: auto;
   display: block;
 }
+h1,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+}
 
 /* Удаление отступов у таблиц */
-table {
+/* table {
   border-collapse: collapse;
   border-spacing: 0;
-}
+} */
 
 /* Удаление встроенных стилей кнопок */
-button {
-  border: none;
-  background: none;
-  padding: 0;
-  cursor: pointer;
-}
 
 /* Удаление возможности изменения размеров textarea */
-textarea {
+/* textarea {
   resize: none;
-}
+} */
 
 /* Удаление отступов у полей форм */
-input,
+/* input,
 textarea,
 select,
 button {
   margin: 0;
-}
+} */
 
 /* Удаление outline при фокусе, можно изменить на custom outline */
 *:focus {
   outline: none;
 }
 
+#h1_block {
+  font-size: 52px;
+  font-weight: 500;
+  /* width: 525px; */
+  line-height: 3.9rem;
+  /* padding: 135px 0 0 0; */
+  /* // border: 1px solid red; */
+
+  span {
+    color: var(--text-color-third);
+  }
+}
+::-webkit-scrollbar {
+  display: none;
+}
+
 /* Медиазапросы */
-@media (max-width: 1280px) {
+/* @media (max-width: 1280px) {
   body {
     font-size: var(--font-size-base-md);
   }
@@ -147,9 +185,9 @@ button {
   .small-text {
     font-size: 10px;
   }
-}
+} */
 
-@media (max-width: 768px) {
+/* @media (max-width: 768px) {
   body {
     font-size: var(--font-size-base-sm);
   }
@@ -174,9 +212,9 @@ button {
   .small-text {
     font-size: 8px;
   }
-}
+} */
 
-@media (max-width: 480px) {
+/* @media (max-width: 480px) {
   body {
     font-size: var(--font-size-base-xs);
   }
@@ -201,4 +239,4 @@ button {
   .small-text {
     font-size: 6px;
   }
-}
+} */

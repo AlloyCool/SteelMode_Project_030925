@@ -1,0 +1,77 @@
+.bbqComplex_empty{
+    padding: 135px 0;
+
+    .bbqComplex_content{
+        .bbqComplex_container{
+            display: flex;
+            flex-direction: column;
+            gap: 55px;
+
+            h1{
+                width: 550px;
+            }
+
+            .bbqComplex_group{
+                display: flex;
+                flex-direction: column;
+                gap: 65px;
+                .bbqComplex_group_list_big{
+                    display: flex;
+                    justify-content: space-between;
+                }
+
+                .bbqComplex_group_card_content{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 15px;
+                    margin-top: 45px;
+                    // border: 1px solid red;
+                    
+                }
+
+                .bbqComplex_group_list_small{
+                    display: flex;
+                    justify-content: space-between;
+                }
+            }
+        }
+    }
+}
+
+
+
+#bbqComplex_small_img{
+    width: 494px;
+    height: 493px;
+    border-radius: 16px;
+    // border: 1px solid red;
+
+}
+
+#bbqComplex_big_img{
+    width: 494px;
+    height: 651px;
+    border-radius: 16px;
+    // border: 1px solid red;
+}
+
+
+#bbqComplex_h5{
+    font-size: 28px;
+    font-weight: 400;
+}
+
+#bbqComplex_p{
+    font-size: 22px;
+    font-weight: 400;
+    color: grey;
+}
+
+#bbqComplex_span{
+    font-size: 20px;
+    font-weight: 400;
+    color: grey;
+
+}
+
+

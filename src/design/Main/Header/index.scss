@@ -1,0 +1,60 @@
+// .header_empty{        
+//     background-image: url('../../../assets/snapedit_1744825729859.png');
+//     background-position: center center;
+//     object-fit: contain;
+//     object-position: center center;
+//     background-repeat: no-repeat;
+//     background-size: cover;
+//     height: 1080px;
+
+//     .header_content{
+//         background-color: #0000007c;
+//         filter: brightness(100%);   
+
+
+//             .header_group_top{
+                
+//                 width: 1600px;
+//                 margin: 0 auto;
+//                 padding: 25px;
+//                 display: flex;
+//                 justify-content:space-between;
+//                 align-items: center;
+//             }
+//     }
+// }
+
+.header_empty {        
+    background-image: url('../../../assets/snapedit_1744825729859.png');
+    background-position: center center;
+    object-fit: contain;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 1080px;  // Высота баннера (порог)
+    border: 1px solid transparent;
+  }
+  
+  .header_group_top {
+    position: fixed;    // Фиксируем слева сверху
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;      // Поверх другого контента
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 9.5rem;
+    background-color: #0000007c;  // Полупрозрачный фон (можно менять)
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    transform: translateY(-100%);  // Скрытый сдвиг вверх
+    opacity: 0;                    // Прозрачность 0
+  }
+  
+  /* Когда добавляется класс .visible, элемент появляется */
+  .header_group_top.visible {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  
+  
+  

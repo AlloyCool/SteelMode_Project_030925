@@ -1,0 +1,67 @@
+.faq_empty {
+    padding: 135px 0;
+  
+    .faq_content {
+      .faq_container {
+        display: flex;
+        flex-direction: column;
+        gap: 55px;
+  
+        h1 {
+          width: 580px;
+          // Дополнительные стили, если необходимо
+        }
+  
+        .faq_group {
+          .faq_item {
+            margin-bottom: 25px; // Отступ между FAQ-элементами
+  
+            .faq_item_header {
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              cursor: pointer;
+              padding-bottom: 25px; // Отступ между текстом и нижней границей
+              border-bottom: 1px solid #ccc; // Граница (можете заменить на нужный цвет)
+  
+              .faq_question {
+                margin: 0;
+                font-size: 1.2rem;
+              }
+  
+              .faq_icon {
+                font-size: 1.5rem;
+                width: 80px;
+                height: 80px;
+                background-color: #EDF5EF;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                border-radius: 100%;
+              }
+            }
+  
+            .faq_item_body {
+              max-height: 0;
+              overflow: hidden;
+              transition: max-height 0.3s ease, margin-top 0.3s ease;
+              
+              &.open {
+                max-height: 300px; /* При необходимости увеличьте высоту или настройте анимацию */
+                margin-top: 25px;
+              }
+  
+              .faq_answer {
+                margin: 0;
+                padding-top: 10px;
+                font-size: 18px;
+                font-weight: 500;
+                width: 1500px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  

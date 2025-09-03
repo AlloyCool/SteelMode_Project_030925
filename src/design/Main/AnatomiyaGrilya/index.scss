@@ -1,0 +1,104 @@
+.anatomiyaGrilya_empty {
+  padding: 135px 120px 75px;
+  // border: 1px solid blue;
+
+  .anatomiyaGrilya_content {
+    margin: 0 auto;
+    // border: 1px solid red;
+
+
+    .anatomiyaGrilya_container {
+      // border: 1px solid orange;
+
+      display: flex;
+      flex-direction: column;
+      gap: 55px;
+
+      h1 {
+        width: 580px;
+        // Дополнительные стили, если необходимо
+      }
+
+      .anatomiyaGrilya_faq{
+        // border: 1px solid red;
+        height: fit-content;
+      }
+
+      .anatomiyaGrilya_group {
+        // border: 1px solid goldenrod;
+        margin-top: 75px;
+
+        display: flex;
+        // align-items: center;
+        justify-content: space-between;
+        // height: fit-content;
+        .grill_item {
+          // border: 1px solid red;
+          width: 715px;
+          // height: 100%;
+          margin-bottom: 25px; // Отступ между элементами
+
+          .grill_item_header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            padding-bottom: 15px; // Отступ между текстом и нижней границей
+            border-bottom: 1px solid #ccc; // Граница (можно изменить цвет)
+
+            .grill_question {
+              margin: 0;
+              font-size: 18px;
+              font-weight: 600;
+              transition: color 0.3s ease;
+            }
+
+            .grill_icon {
+              font-size: 1.5rem;
+              width: 50px;
+              height: 50px;
+              background-color: #EDF5EF;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              border-radius: 100%;
+            }
+          }
+
+          .grill_item_body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, margin-top 0.3s ease;
+
+            &.open {
+              max-height: 300px; /* При необходимости увеличьте высоту */
+              margin-top: 5px;
+            }
+
+            .grill_answer {
+              margin: 0;
+              padding-top: 15px;
+              font-size: 18px;
+              line-height: 160%;
+              // font-weight: 600;
+              width: 665px;
+              // border: 1px solid green;
+            }
+          }
+        }
+
+        /* Активное состояние FAQ элемента */
+        .grill_item.active {
+          .grill_item_header {
+            .grill_question {
+              color: #4D8D5F; // Зеленый (можно заменить на красный, например: #e74c3c)
+              // font-weight: 550;
+              // transition: all .2s ease;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+

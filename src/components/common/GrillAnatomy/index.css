@@ -1,0 +1,157 @@
+.grill_content {
+  /* border: 1px solid blue; */
+  width: fit-content;
+  height: 720px;
+
+  display: flex;
+  /* align-items: center; */
+  /* justify-content: center; */
+  flex-direction: column;
+  /* justify-content: space-evenly; */
+  gap: 0;
+}
+
+.grill_img_1 {
+  transition: all 0.5s ease;
+  z-index: 100;
+  width: 200px;
+  padding: 10px 10px;
+  margin-bottom: -2.2rem;
+}
+
+.grill_img_1:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+  transition: all 0.5s ease;
+  /* background-color: rgba(0, 0, 0, 0.158); */
+}
+
+.grill_img_2 {
+  transition: all 0.5s ease;
+  z-index: 11;
+  width: 230px;
+  padding: 10px 10px;
+  margin-bottom: -2.7rem;
+}
+
+.grill_img_2:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+  transition: all 0.5s ease;
+  /* background-color: rgba(0, 0, 0, 0.158); */
+}
+
+.grill_img_3 {
+  cursor: pointer;
+  transition: all 0.5s ease;
+  z-index: 10;
+  width: 370px;
+  padding: 10px 10px;
+  margin-bottom: -5rem;
+}
+
+.grill_img_3:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+  transition: all 0.5s ease;
+  /* background-color: rgba(0, 0, 0, 0.158); */
+}
+
+.grill_img_4 {
+  cursor: pointer;
+  transition: 0.5s ease;
+  z-index: 8;
+  width: 450px;
+  padding: 10px 10px;
+  margin-bottom: -7rem;
+}
+
+.grill_img_4:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+  transition: all 0.5s ease;
+  /* background-color: rgba(0, 0, 0, 0.158); */
+  border-radius: 10px;
+}
+
+.grill_img_5 {
+  cursor: pointer;
+  transition: 0.2s ease;
+  z-index: -10;
+  /* width: 800px; */
+  /* height: 150px; */
+  width: 352px;
+  margin-bottom: -4.9rem;
+
+  display: flex;
+  /* align-items: center; */
+  justify-content: center;
+  z-index: 6;
+  transition: all 0.5s ease;
+}
+
+.grill_img_6 {
+  cursor: pointer;
+  transition: all 0.5s ease;
+  z-index: 4;
+  width: 350px;
+  padding: 10px 10px;
+  margin-bottom: -3.5rem;
+}
+
+.grill_img_6:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+  transition: all 0.5s ease;
+  /* background-color: rgba(0, 0, 0, 0.158); */
+}
+
+.grill_img_7 {
+  cursor: pointer;
+  transition: all 0.5s ease;
+  z-index: 3;
+  width: 250px;
+  padding: 10px 10px;
+  margin-bottom: -15.5rem;
+}
+
+.grill_img_7:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+  transition: 0.5s ease;
+  /* background-color: rgba(0, 0, 0, 0.158); */
+}
+
+.grill_img_8 {
+  cursor: pointer;
+  transition: all 0.5s ease;
+  z-index: 3;
+  width: 300px;
+  padding: 10px 10px;
+  margin-left: 18rem;
+  margin-bottom: -15.5rem;
+  /* border: 1px solid red; */
+}
+
+.grill_img_8:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+  transition: 0.5s ease;
+  /* background-color: rgba(0, 0, 0, 0.158); */
+}
+
+.grill_9 {
+  cursor: pointer;
+  transition: all 0.5s ease;
+  z-index: 3;
+  width: 250px;
+  padding: 10px 10px;
+  margin-left: 17rem;
+}
+
+.grill_9:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+  transition: 0.5s ease;
+  /* background-color: rgba(0, 0, 0, 0.158); */
+}
